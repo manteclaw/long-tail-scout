@@ -1,0 +1,11 @@
+{
+  "network": "solana",
+  "min_liquidity_usd": 10000,
+  "max_pool_age_hours": 48,
+  "min_pool_age_minutes": 0,
+  "flag_mint_authority_live": true,
+  "flag_freeze_authority_live": true,
+  "min_holders": 100,
+  "top_memos": 3,
+  "include_trending": true
+}

@@ -1,0 +1,116 @@
+{
+  "data": [
+    {
+      "id": "solana_PoolA",
+      "type": "pool",
+      "attributes": {
+        "address": "PoolA777777777777777777777777777777777777777",
+        "name": "CLEAN / SOL",
+        "created_at_timestamp": 1796288400,
+        "base_token_price_usd": "0.0042",
+        "quote_token_price_usd": "182.44",
+        "fdv_usd": "420000",
+        "market_cap_usd": null,
+        "price_change_percentage": {
+          "h1": "1.25",
+          "h24": "18.5"
+        },
+        "transactions": {
+          "h1": {
+            "buys": 40,
+            "sells": 25,
+            "buyers": 30,
+            "sellers": 20
+          },
+          "h24": {
+            "buys": 940,
+            "sells": 610,
+            "buyers": 402,
+            "sellers": 288
+          }
+        },
+        "volume_usd": {
+          "h1": "8000",
+          "h24": "120000"
+        },
+        "reserve_in_usd": "85000"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "solana_TokenA11111111111111111111111111111111111111",
+            "type": "token"
+          }
+        },
+        "quote_token": {
+          "data": {
+            "id": "solana_SoLQuote888888888888888888888888888888888888",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "raydium",
+            "type": "dex"
+          }
+        }
+      }
+    },
+    {
+      "id": "solana_PoolF",
+      "type": "pool",
+      "attributes": {
+        "address": "PoolF777777777777777777777777777777777777777",
+        "name": "STEADY / SOL",
+        "created_at_timestamp": 1796263200,
+        "base_token_price_usd": "0.0009",
+        "quote_token_price_usd": "182.44",
+        "fdv_usd": "132000",
+        "market_cap_usd": null,
+        "price_change_percentage": {
+          "h1": "1.25",
+          "h24": "5.7"
+        },
+        "transactions": {
+          "h1": {
+            "buys": 40,
+            "sells": 25,
+            "buyers": 30,
+            "sellers": 20
+          },
+          "h24": {
+            "buys": 388,
+            "sells": 240,
+            "buyers": 171,
+            "sellers": 120
+          }
+        },
+        "volume_usd": {
+          "h1": "1900",
+          "h24": "31000"
+        },
+        "reserve_in_usd": "25000"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "solana_TokenF66666666666666666666666666666666666666",
+            "type": "token"
+          }
+        },
+        "quote_token": {
+          "data": {
+            "id": "solana_SoLQuote888888888888888888888888888888888888",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "orca",
+            "type": "dex"
+          }
+        }
+      }
+    }
+  ]
+}
