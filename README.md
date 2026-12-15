@@ -28,6 +28,19 @@ Data by CoinGecko API.
    buy/sell activity, holders, mint/freeze authority status, total supply)
    for the top passing candidates.
 
+## Screenshots
+
+Demo mode — bundled sample responses, no API key. Live mode runs the
+identical pipeline on live CoinGecko Onchain data.
+
+![Demo run and test suite](screenshots/01-demo-run.png)
+
+![Screened pools: PASS/FLAG verdicts with reasons](screenshots/02-brief-table.png)
+
+![Due-diligence memo for a passing candidate](screenshots/03-memo.png)
+
+Data by CoinGecko API.
+
 ## Setup
 
 Requirements: Python 3.9+, standard library only — nothing to install.
@@ -66,8 +79,10 @@ Runs the full pipeline against the bundled sample API responses in
 python3 long-tail-scout.py --demo --out-md brief.md --out-json brief.json
 ```
 
-A real output produced this way is checked in at
-[`examples/sample-brief.md`](examples/sample-brief.md).
+Real output produced this way is checked in at
+[`examples/sample-brief.md`](examples/sample-brief.md) and
+[`examples/sample-brief.json`](examples/sample-brief.json) — demo-mode
+output on the bundled fixtures, not live market data.
 
 ### Live mode
 

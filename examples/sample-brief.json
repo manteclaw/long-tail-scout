@@ -1,0 +1,250 @@
+{
+  "generated_at": "2026-12-03T11:00:00+00:00",
+  "network": "solana",
+  "attribution": "Data by CoinGecko API",
+  "config": {
+    "network": "solana",
+    "min_liquidity_usd": 10000.0,
+    "max_pool_age_hours": 48.0,
+    "min_pool_age_minutes": 0.0,
+    "flag_mint_authority_live": true,
+    "flag_freeze_authority_live": true,
+    "min_holders": 100,
+    "top_memos": 3,
+    "include_trending": true
+  },
+  "enrichment": "disabled",
+  "results": [
+    {
+      "pool": {
+        "pool_address": "PoolA777777777777777777777777777777777777777",
+        "name": "CLEAN / SOL",
+        "source": "new+trending",
+        "dex": "raydium",
+        "base_token_address": "TokenA11111111111111111111111111111111111111",
+        "created_at_timestamp": 1796288400,
+        "base_token_price_usd": 0.0042,
+        "fdv_usd": 420000.0,
+        "reserve_in_usd": 85000.0,
+        "volume_h1_usd": 8000.0,
+        "volume_h24_usd": 120000.0,
+        "price_change_h24_pct": 18.5,
+        "buys_h24": 940,
+        "sells_h24": 610,
+        "buyers_h24": 402,
+        "sellers_h24": 288
+      },
+      "token": {
+        "address": "TokenA11111111111111111111111111111111111111",
+        "name": "Clean Token",
+        "symbol": "CLEAN",
+        "price_usd": 0.0042,
+        "total_supply": "100000000",
+        "fdv_usd": 420000.0,
+        "market_cap_usd": 398000.0,
+        "volume_h24_usd": 118000.0,
+        "holders": 412,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "security_fields_exposed": true
+      },
+      "verdict": "PASS",
+      "reasons": [],
+      "age_hours": 2.0
+    },
+    {
+      "pool": {
+        "pool_address": "PoolB777777777777777777777777777777777777777",
+        "name": "MINTY / SOL",
+        "source": "new",
+        "dex": "orca",
+        "base_token_address": "TokenB22222222222222222222222222222222222222",
+        "created_at_timestamp": 1796281200,
+        "base_token_price_usd": 0.0011,
+        "fdv_usd": 165000.0,
+        "reserve_in_usd": 42000.0,
+        "volume_h1_usd": 4100.0,
+        "volume_h24_usd": 66000.0,
+        "price_change_h24_pct": -6.2,
+        "buys_h24": 512,
+        "sells_h24": 388,
+        "buyers_h24": 260,
+        "sellers_h24": 190
+      },
+      "token": {
+        "address": "TokenB22222222222222222222222222222222222222",
+        "name": "Minty Token",
+        "symbol": "MINTY",
+        "price_usd": 0.0011,
+        "total_supply": "150000000",
+        "fdv_usd": 165000.0,
+        "market_cap_usd": 149000.0,
+        "volume_h24_usd": 64000.0,
+        "holders": 250,
+        "mint_authority": "MintAuth999999999999999999999999999999999999",
+        "freeze_authority": null,
+        "security_fields_exposed": true
+      },
+      "verdict": "FLAG",
+      "reasons": [
+        "mint authority still live (new supply can be minted)"
+      ],
+      "age_hours": 4.0
+    },
+    {
+      "pool": {
+        "pool_address": "PoolC777777777777777777777777777777777777777",
+        "name": "THIN / SOL",
+        "source": "new",
+        "dex": "raydium",
+        "base_token_address": "TokenC33333333333333333333333333333333333333",
+        "created_at_timestamp": 1796292000,
+        "base_token_price_usd": 7e-05,
+        "fdv_usd": 9800.0,
+        "reserve_in_usd": 3200.0,
+        "volume_h1_usd": 620.0,
+        "volume_h24_usd": 4100.0,
+        "price_change_h24_pct": 44.0,
+        "buys_h24": 96,
+        "sells_h24": 41,
+        "buyers_h24": 12,
+        "sellers_h24": 9
+      },
+      "token": {
+        "address": "TokenC33333333333333333333333333333333333333",
+        "name": "Thin Token",
+        "symbol": "THIN",
+        "price_usd": 7e-05,
+        "total_supply": "140000000",
+        "fdv_usd": 9800.0,
+        "market_cap_usd": 9100.0,
+        "volume_h24_usd": 3900.0,
+        "holders": 12,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "security_fields_exposed": true
+      },
+      "verdict": "FLAG",
+      "reasons": [
+        "liquidity $3,200 below minimum $10,000",
+        "holders 12 below minimum 100"
+      ],
+      "age_hours": 1.0
+    },
+    {
+      "pool": {
+        "pool_address": "PoolD777777777777777777777777777777777777777",
+        "name": "FROST / SOL",
+        "source": "new",
+        "dex": "orca",
+        "base_token_address": "TokenD44444444444444444444444444444444444444",
+        "created_at_timestamp": 1796270400,
+        "base_token_price_usd": 0.0026,
+        "fdv_usd": 310000.0,
+        "reserve_in_usd": 60000.0,
+        "volume_h1_usd": 5300.0,
+        "volume_h24_usd": 88000.0,
+        "price_change_h24_pct": 9.4,
+        "buys_h24": 703,
+        "sells_h24": 455,
+        "buyers_h24": 388,
+        "sellers_h24": 240
+      },
+      "token": {
+        "address": "TokenD44444444444444444444444444444444444444",
+        "name": "Frost Token",
+        "symbol": "FROST",
+        "price_usd": 0.0026,
+        "total_supply": "119230769",
+        "fdv_usd": 310000.0,
+        "market_cap_usd": 288000.0,
+        "volume_h24_usd": 86000.0,
+        "holders": 900,
+        "mint_authority": null,
+        "freeze_authority": "FreezeAuth9999999999999999999999999999999999",
+        "security_fields_exposed": true
+      },
+      "verdict": "FLAG",
+      "reasons": [
+        "freeze authority still live (holder balances can be frozen)"
+      ],
+      "age_hours": 7.0
+    },
+    {
+      "pool": {
+        "pool_address": "PoolE777777777777777777777777777777777777777",
+        "name": "OLDIE / SOL",
+        "source": "new",
+        "dex": "raydium",
+        "base_token_address": "TokenE55555555555555555555555555555555555555",
+        "created_at_timestamp": 1795953600,
+        "base_token_price_usd": 0.012,
+        "fdv_usd": 1250000.0,
+        "reserve_in_usd": 150000.0,
+        "volume_h1_usd": 9100.0,
+        "volume_h24_usd": 201000.0,
+        "price_change_h24_pct": 3.1,
+        "buys_h24": 1500,
+        "sells_h24": 1200,
+        "buyers_h24": 940,
+        "sellers_h24": 700
+      },
+      "token": {
+        "address": "TokenE55555555555555555555555555555555555555",
+        "name": "Oldie Token",
+        "symbol": "OLDIE",
+        "price_usd": 0.012,
+        "total_supply": "104166666",
+        "fdv_usd": 1250000.0,
+        "market_cap_usd": 1180000.0,
+        "volume_h24_usd": 198000.0,
+        "holders": 5000,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "security_fields_exposed": true
+      },
+      "verdict": "FLAG",
+      "reasons": [
+        "pool age 95.0h exceeds max 48h window"
+      ],
+      "age_hours": 95.0
+    },
+    {
+      "pool": {
+        "pool_address": "PoolF777777777777777777777777777777777777777",
+        "name": "STEADY / SOL",
+        "source": "new+trending",
+        "dex": "orca",
+        "base_token_address": "TokenF66666666666666666666666666666666666666",
+        "created_at_timestamp": 1796263200,
+        "base_token_price_usd": 0.0009,
+        "fdv_usd": 132000.0,
+        "reserve_in_usd": 25000.0,
+        "volume_h1_usd": 1900.0,
+        "volume_h24_usd": 31000.0,
+        "price_change_h24_pct": 5.7,
+        "buys_h24": 388,
+        "sells_h24": 240,
+        "buyers_h24": 171,
+        "sellers_h24": 120
+      },
+      "token": {
+        "address": "TokenF66666666666666666666666666666666666666",
+        "name": "Steady Token",
+        "symbol": "STEADY",
+        "price_usd": 0.0009,
+        "total_supply": "146666666",
+        "fdv_usd": 132000.0,
+        "market_cap_usd": 121000.0,
+        "volume_h24_usd": 30000.0,
+        "holders": 180,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "security_fields_exposed": true
+      },
+      "verdict": "PASS",
+      "reasons": [],
+      "age_hours": 9.0
+    }
+  ]
+}
